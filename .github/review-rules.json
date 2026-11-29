@@ -1,0 +1,15 @@
+{
+    "about": ".github/review-about.md",
+    "paths": [
+        ["red", "src/Controller/**", "the endpoints that save what a user chose: token and user checks"],
+        ["red", "src/Http/**", "the check that keeps a return address inside the site"],
+        ["red", "src/Preference/**", "the queries that read and write the preferences of a user"],
+        ["red", "src/Entity/**", "the table of the preferences in the database"],
+        ["red", "src/RunioEasyAdminUxBundle.php", "what the bundle registers in an application"],
+        ["red", "config/**", "the routes and services of the bundle"],
+        ["red", "tests/Http/**", "the tests of the safety code"],
+        ["green", "demo/src/**", "the demo application"],
+        ["green", "demo/templates/**", "the demo application"],
+        ["green", "demo/translations/**", "the demo application"]
+    ]
+}
