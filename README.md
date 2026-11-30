@@ -162,3 +162,5 @@ npx playwright test
 ```
 
 The browser tests delete all demo products and saved preferences, then seed them again with `php bin/console app:seed-demo --reset`. Do not run them against data you want to keep. They start the demo server when it is not already running.
+
+Pull requests from a branch of this repository are reviewed by the [review gate](https://github.com/RunIO-dev/review-gate): a script sorts each one by risk, and two reviewers check it. The answer goes into the pull request. The rules of this repository are in `.github/review-rules.json`.
